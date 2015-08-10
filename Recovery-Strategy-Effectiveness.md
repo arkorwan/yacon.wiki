@@ -1,4 +1,4 @@
-**Partitioning recovery effectiveness** is measured by comparing generated partitioning files against manually-created reference partitioning. The result is a value ranging from −1 (complete mismatch) to 1 (exact match), calculated based on the average of best-matched distance of each domain
+**Partitioning recovery effectiveness** is used to measure and compare the effectiveness different [recovery strategies](Recovery-Strategies). It is calculated by comparing generated partitioning files against manually-created reference partitioning, for the average of best-matched distance of each domain. The result is a value ranging from −1 (complete mismatch) to 1 (exact match).
 
 ## Result for full-coverage test suites
 
